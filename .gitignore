@@ -1,0 +1,21 @@
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+.env
+venv/
+
+# Redis dump
+dump.rdb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
